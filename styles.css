@@ -1,42 +1,32 @@
 :root {
-  --bg-lily: #FCFBF9;
-  --surface-blush: #FBF1F4;
-  --surface-sage: #EEF3EC;
+  --bg-lily: #FDF8FA;
+  --pink-blush: #FADCE6;
+  --pink-mid: #F4BFD0;
+  --pink-deep: #C96A88;
+  --pink-ink: #6E2D42;
+  --sage-soft: #DCE9DA;
+  --sage-mid: #B6CEB2;
+  --sage-deep: #4A5D4E;
+  --sage-ink: #27362B;
   --card-white: #FFFFFF;
-  --border-pink: #E8C5D0;
-  --border-sage: #CCD8C6;
-  --border-hover: #D99EB2;
-  --ink-forest: #2C3A30;
-  --ink-sage: #4A5D4E;
-  --ink-muted: #6C7A70;
-  --rose-pill-bg: #F6DCE4;
-  --rose-pill-border: #DFB0BF;
-  --rose-pill-ink: #7A3E50;
-  --sage-pill-bg: #E2ECE0;
-  --sage-pill-border: #B7CBB3;
-  --sage-pill-ink: #384C3C;
-  --scroll-thumb: #DFB9C5;
-  --scroll-thumb-hover: #C893A5;
+  --scroll-thumb: #E5A9BC;
+  --scroll-thumb-hover: #C96A88;
 }
 
 body {
   background-color: var(--bg-lily);
   background-image:
-    radial-gradient(circle at 8% 12%, rgba(246, 220, 228, 0.55), transparent 36%),
-    radial-gradient(circle at 92% 18%, rgba(226, 236, 224, 0.55), transparent 38%),
-    radial-gradient(circle at 50% 90%, rgba(246, 220, 228, 0.35), transparent 45%),
-    radial-gradient(#E8C5D0 0.7px, transparent 0.7px);
-  background-size: 100% 100%, 100% 100%, 100% 100%, 24px 24px;
-  color: var(--ink-sage);
+    radial-gradient(circle at 10% 8%, rgba(244, 191, 208, 0.55), transparent 40%),
+    radial-gradient(circle at 90% 16%, rgba(182, 206, 178, 0.55), transparent 40%),
+    radial-gradient(circle at 50% 92%, rgba(244, 191, 208, 0.4), transparent 45%),
+    radial-gradient(#E5A9BC 0.9px, transparent 0.9px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 22px 22px;
+  color: var(--sage-ink);
 }
 
 @keyframes tierMarquee {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(-50%);
-  }
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
 }
 
 .animate-marquee {
@@ -55,22 +45,13 @@ body {
   -webkit-mask-image: linear-gradient(to right, transparent 0%, black 24px, black calc(100% - 24px), transparent 100%);
 }
 
-.tier-scroll::-webkit-scrollbar {
-  height: 6px;
-}
-
-.tier-scroll::-webkit-scrollbar-track {
-  background: transparent;
-}
-
+.tier-scroll::-webkit-scrollbar { height: 6px; }
+.tier-scroll::-webkit-scrollbar-track { background: transparent; }
 .tier-scroll::-webkit-scrollbar-thumb {
   background-color: var(--scroll-thumb);
   border-radius: 9999px;
 }
-
-.tier-scroll::-webkit-scrollbar-thumb:hover {
-  background-color: var(--scroll-thumb-hover);
-}
+.tier-scroll::-webkit-scrollbar-thumb:hover { background-color: var(--scroll-thumb-hover); }
 
 .tier-scroll:hover .animate-marquee,
 .tier-scroll:focus-within .animate-marquee {
@@ -81,7 +62,7 @@ body {
   width: 300px;
   flex-shrink: 0;
   background-color: var(--card-white);
-  border: 1px solid var(--border-pink);
+  border: 1.5px solid var(--pink-mid);
   border-radius: 1.25rem;
   overflow: hidden;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
@@ -94,41 +75,41 @@ body {
 
 .project-card:hover {
   transform: translateY(-4px);
-  border-color: var(--border-hover);
-  box-shadow: 0 14px 26px -8px rgba(122, 62, 80, 0.14);
+  border-color: var(--pink-deep);
+  box-shadow: 0 14px 28px -8px rgba(201, 106, 136, 0.25);
 }
 
 .project-image-box {
   height: 132px;
-  background: linear-gradient(135deg, var(--surface-blush) 0%, var(--bg-lily) 52%, var(--surface-sage) 100%);
-  border-bottom: 1px solid var(--border-pink);
+  background: linear-gradient(135deg, var(--pink-blush) 0%, #FFFFFF 50%, var(--sage-soft) 100%);
+  border-bottom: 1.5px solid var(--pink-mid);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 0.45rem;
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 700;
-  color: var(--ink-forest);
+  color: var(--sage-ink);
   padding: 1rem;
   text-align: center;
 }
 
 .project-image-box::after {
   content: "Open Sandbox ↗";
-  font-size: 0.65rem;
+  font-size: 0.66rem;
   font-weight: 600;
-  padding: 0.22rem 0.7rem;
+  padding: 0.24rem 0.75rem;
   border-radius: 9999px;
-  background-color: var(--rose-pill-bg);
-  border: 1px solid var(--rose-pill-border);
-  color: var(--rose-pill-ink);
+  background-color: var(--pink-deep);
+  color: #FFFFFF;
+  box-shadow: 0 3px 8px rgba(201, 106, 136, 0.25);
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
 .project-card:hover .project-image-box::after {
-  transform: scale(1.05);
-  background-color: #FFFFFF;
+  transform: scale(1.06);
+  background-color: var(--sage-deep);
 }
 
 .project-text-box {
@@ -140,15 +121,13 @@ body {
 }
 
 .project-text-box > span:first-child {
-  background-color: var(--sage-pill-bg) !important;
-  border: 1px solid var(--sage-pill-border);
-  color: var(--sage-pill-ink);
+  background-color: var(--sage-soft) !important;
+  border: 1px solid var(--sage-mid);
+  color: var(--sage-ink);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-marquee {
-    animation: none;
-  }
+  .animate-marquee { animation: none; }
   .tier-scroll {
     scroll-behavior: auto;
     mask-image: none;

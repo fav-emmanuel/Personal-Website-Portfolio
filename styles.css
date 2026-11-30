@@ -1,13 +1,33 @@
 :root {
-  --bg-page: #FDFBF7;
-  --bg-surface: #F4F1EA;
-  --bg-card: #FAF7F0;
-  --border-soft: #E3DEC3;
-  --text-primary: #4A5D4E;
-  --text-heading: #3A4A3E;
-  --text-muted: #6A7A6E;
-  --scroll-thumb: #D6CEB8;
-  --scroll-thumb-hover: #B8AE96;
+  --bg-lily: #FCFBF9;
+  --surface-blush: #FBF1F4;
+  --surface-sage: #EEF3EC;
+  --card-white: #FFFFFF;
+  --border-pink: #E8C5D0;
+  --border-sage: #CCD8C6;
+  --border-hover: #D99EB2;
+  --ink-forest: #2C3A30;
+  --ink-sage: #4A5D4E;
+  --ink-muted: #6C7A70;
+  --rose-pill-bg: #F6DCE4;
+  --rose-pill-border: #DFB0BF;
+  --rose-pill-ink: #7A3E50;
+  --sage-pill-bg: #E2ECE0;
+  --sage-pill-border: #B7CBB3;
+  --sage-pill-ink: #384C3C;
+  --scroll-thumb: #DFB9C5;
+  --scroll-thumb-hover: #C893A5;
+}
+
+body {
+  background-color: var(--bg-lily);
+  background-image:
+    radial-gradient(circle at 8% 12%, rgba(246, 220, 228, 0.55), transparent 36%),
+    radial-gradient(circle at 92% 18%, rgba(226, 236, 224, 0.55), transparent 38%),
+    radial-gradient(circle at 50% 90%, rgba(246, 220, 228, 0.35), transparent 45%),
+    radial-gradient(#E8C5D0 0.7px, transparent 0.7px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 24px 24px;
+  color: var(--ink-sage);
 }
 
 @keyframes tierMarquee {
@@ -22,7 +42,7 @@
 .animate-marquee {
   display: flex;
   width: max-content;
-  animation: tierMarquee 36s linear infinite;
+  animation: tierMarquee 38s linear infinite;
 }
 
 .tier-scroll {
@@ -31,6 +51,8 @@
   scroll-behavior: smooth;
   scrollbar-width: thin;
   scrollbar-color: var(--scroll-thumb) transparent;
+  mask-image: linear-gradient(to right, transparent 0%, black 24px, black calc(100% - 24px), transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 24px, black calc(100% - 24px), transparent 100%);
 }
 
 .tier-scroll::-webkit-scrollbar {
@@ -50,48 +72,77 @@
   background-color: var(--scroll-thumb-hover);
 }
 
-/* Pause auto-scroll on hover or keyboard focus so visitors can scroll freely */
 .tier-scroll:hover .animate-marquee,
 .tier-scroll:focus-within .animate-marquee {
   animation-play-state: paused;
 }
 
 .project-card {
-  width: 290px;
+  width: 300px;
   flex-shrink: 0;
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-soft);
-  border-radius: 1rem;
+  background-color: var(--card-white);
+  border: 1px solid var(--border-pink);
+  border-radius: 1.25rem;
   overflow: hidden;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.25s ease;
   display: flex;
   flex-direction: column;
+  text-decoration: none;
 }
 
 .project-card:hover {
-  transform: translateY(-3px);
-  border-color: #C8BFA6;
-  box-shadow: 0 8px 20px rgba(58, 74, 62, 0.08);
+  transform: translateY(-4px);
+  border-color: var(--border-hover);
+  box-shadow: 0 14px 26px -8px rgba(122, 62, 80, 0.14);
 }
 
 .project-image-box {
-  height: 140px;
-  background-color: var(--bg-surface);
-  border-bottom: 1px solid var(--border-soft);
+  height: 132px;
+  background: linear-gradient(135deg, var(--surface-blush) 0%, var(--bg-lily) 52%, var(--surface-sage) 100%);
+  border-bottom: 1px solid var(--border-pink);
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: 0.75rem;
-  color: var(--text-muted);
-  padding: 0.75rem;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-forest);
+  padding: 1rem;
   text-align: center;
 }
 
+.project-image-box::after {
+  content: "Open Sandbox ↗";
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.22rem 0.7rem;
+  border-radius: 9999px;
+  background-color: var(--rose-pill-bg);
+  border: 1px solid var(--rose-pill-border);
+  color: var(--rose-pill-ink);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.project-card:hover .project-image-box::after {
+  transform: scale(1.05);
+  background-color: #FFFFFF;
+}
+
 .project-text-box {
-  padding: 1rem;
+  padding: 1.1rem;
   display: flex;
   flex-direction: column;
-  gap: 0.35rem;
+  gap: 0.4rem;
+  flex: 1;
+}
+
+.project-text-box > span:first-child {
+  background-color: var(--sage-pill-bg) !important;
+  border: 1px solid var(--sage-pill-border);
+  color: var(--sage-pill-ink);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -100,5 +151,7 @@
   }
   .tier-scroll {
     scroll-behavior: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
   }
 }

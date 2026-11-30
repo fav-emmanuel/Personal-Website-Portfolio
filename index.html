@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Favour Emmanuel | Software Engineering Portfolio</title>
+  <title>Favour Emmanuel | Personal Portfolio</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -21,638 +21,660 @@
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body class="bg-[#FDFBF7] text-[#4A5D4E] font-comfortaa min-h-screen p-6 md:p-12">
-  <div class="max-w-6xl mx-auto space-y-10">
-    <!-- Top Navigation -->
-    <header class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-b border-[#E3DEC3] pb-6">
-      <div>
-        <h1 class="text-2xl md:text-3xl font-bold text-[#3A4A3E]">Favour Emmanuel</h1>
-        <p class="text-sm text-[#6A7A6E] mt-1">Software Engineering Portfolio</p>
+<body class="bg-[#FCFBF9] text-[#4A5D4E] font-comfortaa min-h-screen p-6 md:p-12">
+  <div class="max-w-6xl mx-auto space-y-12">
+    <!-- Personal Portfolio Header -->
+    <header class="bg-white/90 border border-[#E8C5D0] rounded-2xl p-6 md:p-8 shadow-sm space-y-5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-b border-[#F3DCE4] pb-5">
+        <div>
+          <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-[#E2ECE0] border border-[#B7CBB3] text-[#384C3C] mb-2">
+            Personal Portfolio
+          </span>
+          <h1 class="text-2xl md:text-3xl font-bold text-[#2C3A30]">Favour Emmanuel</h1>
+          <p class="text-sm text-[#6C7A70] mt-1">BSc (Hons) Software Engineering Student • Full-Stack, AI &amp; Embedded Systems</p>
+        </div>
+        <nav class="flex flex-wrap items-center gap-2.5 text-xs sm:text-sm">
+          <a href="#omni" class="px-3.5 py-2 rounded-xl bg-[#F6DCE4] border border-[#DFB0BF] text-[#7A3E50] font-semibold hover:bg-[#F2CBD7] transition">OMNI</a>
+          <a href="#road-to-25" class="px-3.5 py-2 rounded-xl bg-[#EEF3EC] border border-[#CCD8C6] text-[#2C3A30] font-semibold hover:bg-[#E2ECE0] transition">Road to 25</a>
+          <a href="#about" class="px-3.5 py-2 rounded-xl hover:bg-[#FBF1F4] transition">About</a>
+          <a href="https://github.com/fav-emmanuel" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#4A5D4E] text-[#FCFBF9] font-semibold hover:bg-[#384C3C] transition">GitHub</a>
+        </nav>
       </div>
-      <nav class="flex flex-wrap items-center gap-3 text-xs sm:text-sm">
-        <a href="#about" class="px-3 py-1.5 rounded-lg hover:bg-[#F4F1EA] transition">About Me</a>
-        <a href="#tech-stack" class="px-3 py-1.5 rounded-lg hover:bg-[#F4F1EA] transition">Tech Stack</a>
-        <a href="https://github.com/fav-emmanuel" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg hover:bg-[#F4F1EA] transition">GitHub Profile</a>
-        <a href="https://github.com/fav-emmanuel/Personal-Website-Portfolio" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg bg-[#F4F1EA] border border-[#E3DEC3] font-semibold text-[#3A4A3E] hover:bg-[#EBE6D8] transition">Portfolio Repo</a>
-      </nav>
+
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div class="space-y-2.5 max-w-2xl">
+          <h2 class="text-xl md:text-2xl font-bold text-[#2C3A30]">Building thoughtful software, interactive tools, and connected hardware.</h2>
+          <p class="text-sm leading-relaxed text-[#4A5D4E]">
+            This portfolio brings together my standalone AI hardware assistant (<strong class="text-[#2C3A30]">OMNI</strong>) alongside my <strong class="text-[#2C3A30]">Road to 25</strong> engineering progression across five technical tiers—each with a live interactive browser sandbox and source repository.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-3 py-1.5 rounded-full bg-[#F6DCE4] border border-[#DFB0BF] text-[#7A3E50] font-semibold">Python &amp; FastAPI</span>
+          <span class="px-3 py-1.5 rounded-full bg-[#E2ECE0] border border-[#B7CBB3] text-[#384C3C] font-semibold">TypeScript</span>
+          <span class="px-3 py-1.5 rounded-full bg-[#F6DCE4] border border-[#DFB0BF] text-[#7A3E50] font-semibold">PostgreSQL &amp; pgvector</span>
+          <span class="px-3 py-1.5 rounded-full bg-[#E2ECE0] border border-[#B7CBB3] text-[#384C3C] font-semibold">ESP32-S3</span>
+        </div>
+      </div>
     </header>
 
-    <main id="projects" class="space-y-12 pb-16">
-      <!-- Intro -->
-      <section class="bg-[#F4F1EA] p-6 md:p-8 rounded-2xl border border-[#E3DEC3] shadow-sm space-y-2">
-        <h2 class="text-xl font-bold text-[#3A4A3E]">Road to 25 Initiative</h2>
-        <p class="text-sm leading-relaxed">
-          Welcome to my 25-project software engineering portfolio. This initiative tracks my hands-on progression across five technical tiers—moving from foundational algorithms and utilities up to distributed systems, data pipelines, and machine learning architectures. Hover any tier to pause and scroll horizontally, or click a card to launch its live page.
-        </p>
-      </section>
-
-      <!-- Flagship -->
-      <section class="bg-[#F4F1EA] p-6 md:p-8 rounded-2xl border border-[#E3DEC3] shadow-sm space-y-5">
-        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+    <main class="space-y-14 pb-16">
+      <!-- DEDICATED OMNI SECTION -->
+      <section id="omni" class="bg-[#FBF1F4] p-6 md:p-8 rounded-2xl border border-[#E8C5D0] shadow-sm space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-[#E8C5D0] pb-4">
           <div>
-            <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-[#FAF7F0] border border-[#E3DEC3] text-[#3A4A3E] mb-2">
-              Featured Flagship • AI &amp; Embedded Hardware
+            <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-[#F6DCE4] border border-[#DFB0BF] text-[#7A3E50] mb-2">
+              Dedicated Project • Personal AI Assistant
             </span>
-            <h2 class="text-2xl font-bold text-[#3A4A3E]">OMNI — Personal AI Hardware Assistant</h2>
-            <p class="text-xs text-[#6A7A6E] mt-1">FastAPI • PostgreSQL (pgvector) • ESP32-S3 • PlatformIO</p>
+            <h2 class="text-2xl font-bold text-[#2C3A30]">OMNI</h2>
+            <p class="text-xs text-[#6C7A70] mt-1">FastAPI • PostgreSQL (pgvector) • Waveshare ESP32-S3 Touch AMOLED • PlatformIO</p>
           </div>
           <a
             href="https://github.com/fav-emmanuel/Omni"
             target="_blank"
             rel="noopener noreferrer"
-            class="self-start sm:self-auto text-xs font-semibold px-4 py-2.5 rounded-xl bg-[#FAF7F0] border border-[#E3DEC3] text-[#3A4A3E] hover:bg-[#EBE6D8] transition"
+            class="self-start sm:self-auto text-xs font-semibold px-4 py-2.5 rounded-xl bg-[#4A5D4E] text-[#FCFBF9] hover:bg-[#384C3C] transition"
           >
-            View Architecture on GitHub →
+            Explore OMNI on GitHub →
           </a>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-5 items-start">
-          <div class="md:col-span-2 space-y-3 text-sm leading-relaxed">
+          <div class="md:col-span-2 space-y-3 text-sm leading-relaxed bg-white p-5 rounded-xl border border-[#E8C5D0]">
             <p>
-              OMNI is a standalone AI personal assistant engineered to bridge cloud intelligence with portable embedded hardware on a Waveshare ESP32-S3 1.75-inch AMOLED round touch display board with rechargeable battery and GPS support.
+              <strong class="text-[#2C3A30]">OMNI</strong> is a standalone AI personal assistant built around a Waveshare ESP32-S3 1.75-inch round AMOLED touch display with a rechargeable battery, paired with a cloud memory service.
             </p>
             <p>
-              Backed by a Python FastAPI backend and PostgreSQL with <code class="px-1.5 py-0.5 rounded bg-[#FAF7F0] border border-[#E3DEC3] text-xs">pgvector</code>, OMNI supports multi-tier persistent memory, daily logging, device pinging, and an interactive web simulator.
+              Its backend uses Python, FastAPI, and PostgreSQL with <code class="px-1.5 py-0.5 rounded bg-[#FBF1F4] border border-[#E8C5D0] text-xs text-[#7A3E50]">pgvector</code> for multi-tier memory retrieval, structured habit/life logging, cross-device pinging, and a browser simulator.
             </p>
           </div>
-          <div class="bg-[#FAF7F0] p-4 rounded-xl border border-[#E3DEC3] space-y-2 text-xs">
-            <h3 class="font-bold text-sm text-[#3A4A3E]">Core Capabilities</h3>
-            <ul class="space-y-1.5 text-[#4A5D4E]">
-              <li>• Multi-Tier Memory: Vector-backed recall with PostgreSQL &amp; pgvector.</li>
-              <li>• Life &amp; Habit Logging: Structured tracking for routines and goals.</li>
-              <li>• Embedded Firmware: Custom PlatformIO build for ESP32-S3 AMOLED hardware.</li>
-              <li>• Device Ecosystem: Cross-device pinging and browser simulator.</li>
+          <div class="bg-[#EEF3EC] p-5 rounded-xl border border-[#CCD8C6] space-y-2.5 text-xs">
+            <h3 class="font-bold text-sm text-[#2C3A30]">OMNI Highlights</h3>
+            <ul class="space-y-2 text-[#384C3C]">
+              <li>• <strong>Persistent Memory:</strong> Vector search &amp; structured recall via FastAPI + pgvector.</li>
+              <li>• <strong>AMOLED Hardware:</strong> Custom PlatformIO firmware for ESP32-S3 touch UI.</li>
+              <li>• <strong>Daily Workflows:</strong> Habit/life logging, device pinging &amp; web testbench.</li>
             </ul>
           </div>
         </div>
       </section>
 
-      <!-- TIER 1 -->
-      <section class="space-y-4">
-        <h3 class="text-xl font-semibold text-[#3A4A3E] border-b border-[#E3DEC3] pb-2">Tier 1: Core Algorithms &amp; Utilities</h3>
-        <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 1 projects">
-          <div class="animate-marquee flex gap-6">
-            <a href="https://fav-emmanuel.github.io/caesar-cipher/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Caesar Cipher Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Caesar Cipher Encoder/Decoder</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Interactive text encryption and decryption utility with shift key control.</p>
-              </div>
-            </a>
-
-            <a href="https://fav-emmanuel.github.io/password-strength-meter/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Password Strength Meter Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Password Strength Meter</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Algorithmic security analyzer assessing entropy, character sets, and strength.</p>
-              </div>
-            </a>
-
-            <a href="https://fav-emmanuel.github.io/contact-book-dictionary/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Contact Book Dictionary Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Contact Book Dictionary</h4>
-                <p class="text-xs text-[#6A7A6E]">SQL + Python</p>
-                <p class="text-xs leading-relaxed">Structured directory for adding, searching, and managing contact records.</p>
-              </div>
-            </a>
-
-            <a href="https://fav-emmanuel.github.io/csv-report-parser/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">CSV Report Parser Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">CSV Report Parser</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Data parser for inspecting CSV columns, rows, and numeric summaries.</p>
-              </div>
-            </a>
-
-            <a href="https://fav-emmanuel.github.io/habit-tracker-cli/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Habit Tracker CLI Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Habit Tracker CLI</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Habit and streak tracker with weekly goals, filters, and CLI commands.</p>
-              </div>
-            </a>
-
-            <!-- Duplicate set for continuous loop -->
-            <a href="https://fav-emmanuel.github.io/caesar-cipher/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Caesar Cipher Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Caesar Cipher Encoder/Decoder</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Interactive text encryption and decryption utility with shift key control.</p>
-              </div>
-            </a>
-
-            <a href="https://fav-emmanuel.github.io/password-strength-meter/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Password Strength Meter Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Password Strength Meter</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Algorithmic security analyzer assessing entropy, character sets, and strength.</p>
-              </div>
-            </a>
-
-            <a href="https://fav-emmanuel.github.io/contact-book-dictionary/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Contact Book Dictionary Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Contact Book Dictionary</h4>
-                <p class="text-xs text-[#6A7A6E]">SQL + Python</p>
-                <p class="text-xs leading-relaxed">Structured directory for adding, searching, and managing contact records.</p>
-              </div>
-            </a>
-
-            <a href="https://fav-emmanuel.github.io/csv-report-parser/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">CSV Report Parser Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">CSV Report Parser</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Data parser for inspecting CSV columns, rows, and numeric summaries.</p>
-              </div>
-            </a>
-
-            <a href="https://fav-emmanuel.github.io/habit-tracker-cli/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Habit Tracker CLI Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 1</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Habit Tracker CLI</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Habit and streak tracker with weekly goals, filters, and CLI commands.</p>
-              </div>
-            </a>
+      <!-- ROAD TO 25 TIERS -->
+      <div id="road-to-25" class="space-y-12">
+        <div class="bg-white p-6 md:p-8 rounded-2xl border border-[#E8C5D0] shadow-sm flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          <div class="space-y-1.5">
+            <span class="inline-block text-xs font-semibold px-3 py-1 rounded-full bg-[#E2ECE0] border border-[#B7CBB3] text-[#384C3C]">
+              25-Project Build Series
+            </span>
+            <h2 class="text-2xl font-bold text-[#2C3A30]">Road to 25</h2>
+            <p class="text-sm leading-relaxed max-w-3xl">
+              Five progressive tiers of hands-on engineering projects. Hover any tier strip to pause and scroll horizontally, or click a card to open its live sandbox.
+            </p>
           </div>
         </div>
-      </section>
 
-      <!-- TIER 2 -->
-      <section class="space-y-4">
-        <h3 class="text-xl font-semibold text-[#3A4A3E] border-b border-[#E3DEC3] pb-2">Tier 2: Simulators &amp; Trackers</h3>
-        <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 2 projects">
-          <div class="animate-marquee flex gap-6">
-            <a href="https://fav-emmanuel.github.io/bank-account-simulator/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Bank Account Simulator Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Bank Account Simulator</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Account balance, deposits, withdrawals, and transaction history logic.</p>
-              </div>
-            </a>
+        <!-- TIER 1 -->
+        <section class="space-y-4">
+          <h3 class="text-xl font-semibold text-[#2C3A30] border-b border-[#E8C5D0] pb-2">Tier 1: Core Algorithms &amp; Utilities</h3>
+          <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 1 projects">
+            <div class="animate-marquee flex gap-6">
+              <a href="https://fav-emmanuel.github.io/caesar-cipher/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Caesar Cipher</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Caesar Cipher Encoder/Decoder</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Interactive text encryption and decryption utility with shift key control.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/book-price-tracker/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Book Price Tracker Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Book Price Tracker with Alerts</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Price monitoring workflow tracking book costs and target thresholds.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/password-strength-meter/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Password Strength Meter</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Password Strength Meter</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Algorithmic security analyzer assessing entropy, character sets, and strength.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/personal-expense-tracker/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Personal Expense Tracker Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Personal Expense Tracker</h4>
-                <p class="text-xs text-[#6A7A6E]">SQLite + Python</p>
-                <p class="text-xs leading-relaxed">Spending categorizer and budget tracker backed by structured records.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/contact-book-dictionary/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Contact Book Dictionary</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Contact Book Dictionary</h4>
+                  <p class="text-xs text-[#6C7A70]">SQL + Python</p>
+                  <p class="text-xs leading-relaxed">Structured directory for adding, searching, and managing contact records.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/pomodoro-productivity-timer/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Pomodoro Timer Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Pomodoro Productivity Timer</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Focus and break interval timer for structured study and build sprints.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/csv-report-parser/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">CSV Report Parser</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">CSV Report Parser</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Data parser for inspecting CSV columns, rows, and numeric summaries.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/rest-api-weather-dashboard/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Weather Dashboard Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">REST API Weather Dashboard</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Forecast view displaying temperature, conditions, and API status states.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/habit-tracker-cli/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Habit Tracker CLI</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Habit Tracker CLI</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Habit and streak tracker with weekly goals, filters, and CLI commands.</p>
+                </div>
+              </a>
 
-            <!-- Duplicate set -->
-            <a href="https://fav-emmanuel.github.io/bank-account-simulator/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Bank Account Simulator Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Bank Account Simulator</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Account balance, deposits, withdrawals, and transaction history logic.</p>
-              </div>
-            </a>
+              <!-- Duplicate set -->
+              <a href="https://fav-emmanuel.github.io/caesar-cipher/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Caesar Cipher</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Caesar Cipher Encoder/Decoder</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Interactive text encryption and decryption utility with shift key control.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/book-price-tracker/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Book Price Tracker Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Book Price Tracker with Alerts</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Price monitoring workflow tracking book costs and target thresholds.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/password-strength-meter/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Password Strength Meter</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Password Strength Meter</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Algorithmic security analyzer assessing entropy, character sets, and strength.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/personal-expense-tracker/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Personal Expense Tracker Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Personal Expense Tracker</h4>
-                <p class="text-xs text-[#6A7A6E]">SQLite + Python</p>
-                <p class="text-xs leading-relaxed">Spending categorizer and budget tracker backed by structured records.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/contact-book-dictionary/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Contact Book Dictionary</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Contact Book Dictionary</h4>
+                  <p class="text-xs text-[#6C7A70]">SQL + Python</p>
+                  <p class="text-xs leading-relaxed">Structured directory for adding, searching, and managing contact records.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/pomodoro-productivity-timer/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Pomodoro Timer Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Pomodoro Productivity Timer</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Focus and break interval timer for structured study and build sprints.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/csv-report-parser/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">CSV Report Parser</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">CSV Report Parser</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Data parser for inspecting CSV columns, rows, and numeric summaries.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/rest-api-weather-dashboard/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Weather Dashboard Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 2</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">REST API Weather Dashboard</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Forecast view displaying temperature, conditions, and API status states.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/habit-tracker-cli/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Habit Tracker CLI</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 1</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Habit Tracker CLI</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Habit and streak tracker with weekly goals, filters, and CLI commands.</p>
+                </div>
+              </a>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- TIER 3 -->
-      <section class="space-y-4">
-        <h3 class="text-xl font-semibold text-[#3A4A3E] border-b border-[#E3DEC3] pb-2">Tier 3: Full-Stack &amp; Applied Systems</h3>
-        <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 3 projects">
-          <div class="animate-marquee flex gap-6">
-            <a href="https://fav-emmanuel.github.io/discord-moderation-bot/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Discord Moderation Bot Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Discord Moderation Bot</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Automated moderation rules, command handlers, and audit log workflows.</p>
-              </div>
-            </a>
+        <!-- TIER 2 -->
+        <section class="space-y-4">
+          <h3 class="text-xl font-semibold text-[#2C3A30] border-b border-[#E8C5D0] pb-2">Tier 2: Simulators &amp; Trackers</h3>
+          <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 2 projects">
+            <div class="animate-marquee flex gap-6">
+              <a href="https://fav-emmanuel.github.io/bank-account-simulator/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Bank Account Simulator</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Bank Account Simulator</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Account balance, deposits, withdrawals, and transaction history logic.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/fullstack-todo-app/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Full-Stack Todo App Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Full-Stack Todo Application</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Task manager with priority states, filtering, and persistent storage.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/book-price-tracker/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Book Price Tracker</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Book Price Tracker with Alerts</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Price monitoring workflow tracking book costs and target thresholds.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/pandas-financial-statement-analyzer/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Financial Statement Analyzer Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Pandas Financial Statement Analyzer</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Tabular financial breakdown computing ratios, margins, and period deltas.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/personal-expense-tracker/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Personal Expense Tracker</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Personal Expense Tracker</h4>
+                  <p class="text-xs text-[#6C7A70]">SQLite + Python</p>
+                  <p class="text-xs leading-relaxed">Spending categorizer and budget tracker backed by structured records.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/pytest-dockerized-web-app/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Dockerized Web App Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Pytest &amp; Dockerized Web App</h4>
-                <p class="text-xs text-[#6A7A6E]">Python + Docker</p>
-                <p class="text-xs leading-relaxed">Containerized web service paired with automated test coverage.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/pomodoro-productivity-timer/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Pomodoro Timer</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Pomodoro Productivity Timer</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Focus and break interval timer for structured study and build sprints.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/user-auth-service-jwt/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">JWT Auth Service Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">User Auth Service with JWT</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Authentication flow covering credential validation, tokens, and route guards.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/rest-api-weather-dashboard/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Weather Dashboard</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">REST API Weather Dashboard</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Forecast view displaying temperature, conditions, and API status states.</p>
+                </div>
+              </a>
 
-            <!-- Duplicate set -->
-            <a href="https://fav-emmanuel.github.io/discord-moderation-bot/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Discord Moderation Bot Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Discord Moderation Bot</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Automated moderation rules, command handlers, and audit log workflows.</p>
-              </div>
-            </a>
+              <!-- Duplicate set -->
+              <a href="https://fav-emmanuel.github.io/bank-account-simulator/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Bank Account Simulator</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Bank Account Simulator</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Account balance, deposits, withdrawals, and transaction history logic.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/fullstack-todo-app/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Full-Stack Todo App Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Full-Stack Todo Application</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Task manager with priority states, filtering, and persistent storage.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/book-price-tracker/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Book Price Tracker</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Book Price Tracker with Alerts</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Price monitoring workflow tracking book costs and target thresholds.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/pandas-financial-statement-analyzer/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Financial Statement Analyzer Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Pandas Financial Statement Analyzer</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Tabular financial breakdown computing ratios, margins, and period deltas.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/personal-expense-tracker/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Personal Expense Tracker</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Personal Expense Tracker</h4>
+                  <p class="text-xs text-[#6C7A70]">SQLite + Python</p>
+                  <p class="text-xs leading-relaxed">Spending categorizer and budget tracker backed by structured records.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/pytest-dockerized-web-app/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Dockerized Web App Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Pytest &amp; Dockerized Web App</h4>
-                <p class="text-xs text-[#6A7A6E]">Python + Docker</p>
-                <p class="text-xs leading-relaxed">Containerized web service paired with automated test coverage.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/pomodoro-productivity-timer/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Pomodoro Timer</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Pomodoro Productivity Timer</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Focus and break interval timer for structured study and build sprints.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/user-auth-service-jwt/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">JWT Auth Service Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 3</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">User Auth Service with JWT</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Authentication flow covering credential validation, tokens, and route guards.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/rest-api-weather-dashboard/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Weather Dashboard</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 2</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">REST API Weather Dashboard</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Forecast view displaying temperature, conditions, and API status states.</p>
+                </div>
+              </a>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- TIER 4 -->
-      <section class="space-y-4">
-        <h3 class="text-xl font-semibold text-[#3A4A3E] border-b border-[#E3DEC3] pb-2">Tier 4: Data Pipelines, APIs &amp; Security</h3>
-        <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 4 projects">
-          <div class="animate-marquee flex gap-6">
-            <a href="https://fav-emmanuel.github.io/async-high-throughput-scraper/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Async Scraper Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Async High-Throughput Scraper</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Concurrent collection pipeline with rate limiting and retry handling.</p>
-              </div>
-            </a>
+        <!-- TIER 3 -->
+        <section class="space-y-4">
+          <h3 class="text-xl font-semibold text-[#2C3A30] border-b border-[#E8C5D0] pb-2">Tier 3: Full-Stack &amp; Applied Systems</h3>
+          <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 3 projects">
+            <div class="animate-marquee flex gap-6">
+              <a href="https://fav-emmanuel.github.io/discord-moderation-bot/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Discord Moderation Bot</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Discord Moderation Bot</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Automated moderation rules, command handlers, and audit log workflows.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/etl-data-pipeline-airflow/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Airflow ETL Pipeline Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">ETL Data Pipeline with Airflow</h4>
-                <p class="text-xs text-[#6A7A6E]">Python + Airflow</p>
-                <p class="text-xs leading-relaxed">Scheduled DAG stages extracting, transforming, and loading datasets.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/fullstack-todo-app/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Full-Stack Todo App</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Full-Stack Todo Application</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Task manager with priority states, filtering, and persistent storage.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/graphql-ecommerce-api/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">GraphQL E-Commerce API Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">GraphQL E-Commerce API Server</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Typed schema queries and mutations for products, carts, and orders.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/pandas-financial-statement-analyzer/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Financial Statement Analyzer</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Pandas Financial Statement Analyzer</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Tabular financial breakdown computing ratios, margins, and period deltas.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/realtime-chat-app/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Realtime Chat App Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Real-Time Multi-User Chat App</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Live messaging room interface with presence and event stream updates.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/pytest-dockerized-web-app/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Dockerized Web App</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Pytest &amp; Dockerized Web App</h4>
+                  <p class="text-xs text-[#6C7A70]">Python + Docker</p>
+                  <p class="text-xs leading-relaxed">Containerized web service paired with automated test coverage.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/secure-file-vault-aes256/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">AES-256 File Vault Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Secure File Vault with AES-256</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Encryption and decryption workflow for protecting sensitive payloads.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/user-auth-service-jwt/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">JWT Auth Service</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">User Auth Service with JWT</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Authentication flow covering credential validation, tokens, and route guards.</p>
+                </div>
+              </a>
 
-            <!-- Duplicate set -->
-            <a href="https://fav-emmanuel.github.io/async-high-throughput-scraper/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Async Scraper Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Async High-Throughput Scraper</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Concurrent collection pipeline with rate limiting and retry handling.</p>
-              </div>
-            </a>
+              <!-- Duplicate set -->
+              <a href="https://fav-emmanuel.github.io/discord-moderation-bot/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Discord Moderation Bot</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Discord Moderation Bot</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Automated moderation rules, command handlers, and audit log workflows.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/etl-data-pipeline-airflow/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Airflow ETL Pipeline Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">ETL Data Pipeline with Airflow</h4>
-                <p class="text-xs text-[#6A7A6E]">Python + Airflow</p>
-                <p class="text-xs leading-relaxed">Scheduled DAG stages extracting, transforming, and loading datasets.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/fullstack-todo-app/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Full-Stack Todo App</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Full-Stack Todo Application</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Task manager with priority states, filtering, and persistent storage.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/graphql-ecommerce-api/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">GraphQL E-Commerce API Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">GraphQL E-Commerce API Server</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Typed schema queries and mutations for products, carts, and orders.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/pandas-financial-statement-analyzer/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Financial Statement Analyzer</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Pandas Financial Statement Analyzer</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Tabular financial breakdown computing ratios, margins, and period deltas.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/realtime-chat-app/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Realtime Chat App Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Real-Time Multi-User Chat App</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Live messaging room interface with presence and event stream updates.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/pytest-dockerized-web-app/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Dockerized Web App</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Pytest &amp; Dockerized Web App</h4>
+                  <p class="text-xs text-[#6C7A70]">Python + Docker</p>
+                  <p class="text-xs leading-relaxed">Containerized web service paired with automated test coverage.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/secure-file-vault-aes256/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">AES-256 File Vault Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 4</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Secure File Vault with AES-256</h4>
-                <p class="text-xs text-[#6A7A6E]">Python</p>
-                <p class="text-xs leading-relaxed">Encryption and decryption workflow for protecting sensitive payloads.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/user-auth-service-jwt/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">JWT Auth Service</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 3</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">User Auth Service with JWT</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Authentication flow covering credential validation, tokens, and route guards.</p>
+                </div>
+              </a>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- TIER 5 -->
-      <section class="space-y-4">
-        <h3 class="text-xl font-semibold text-[#3A4A3E] border-b border-[#E3DEC3] pb-2">Tier 5: Compilers, AI &amp; Distributed Systems</h3>
-        <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 5 projects">
-          <div class="animate-marquee flex gap-6">
-            <a href="https://fav-emmanuel.github.io/custom-linter-static-analyzer/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Static Analyzer Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Custom Linter &amp; Static Analyzer</h4>
-                <p class="text-xs text-[#6A7A6E]">Python / TypeScript</p>
-                <p class="text-xs leading-relaxed">Rule-driven code inspection checking style, patterns, and diagnostics.</p>
-              </div>
-            </a>
+        <!-- TIER 4 -->
+        <section class="space-y-4">
+          <h3 class="text-xl font-semibold text-[#2C3A30] border-b border-[#E8C5D0] pb-2">Tier 4: Data Pipelines, APIs &amp; Security</h3>
+          <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 4 projects">
+            <div class="animate-marquee flex gap-6">
+              <a href="https://fav-emmanuel.github.io/async-high-throughput-scraper/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Async Scraper</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Async High-Throughput Scraper</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Concurrent collection pipeline with rate limiting and retry handling.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/high-frequency-trading-backengine/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Trading Backengine Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">High-Frequency Trading Backengine</h4>
-                <p class="text-xs text-[#6A7A6E]">Systems &amp; Simulation</p>
-                <p class="text-xs leading-relaxed">Event-driven order book and strategy simulation engine.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/etl-data-pipeline-airflow/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Airflow ETL Pipeline</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">ETL Data Pipeline with Airflow</h4>
+                  <p class="text-xs text-[#6C7A70]">Python + Airflow</p>
+                  <p class="text-xs leading-relaxed">Scheduled DAG stages extracting, transforming, and loading datasets.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/local-rag-document-search/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Local RAG Search Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Local RAG Document Search Engine</h4>
-                <p class="text-xs text-[#6A7A6E]">Python + Vector Search</p>
-                <p class="text-xs leading-relaxed">Document retrieval and context-grounded querying over local notes.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/graphql-ecommerce-api/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">GraphQL E-Commerce API</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">GraphQL E-Commerce API Server</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Typed schema queries and mutations for products, carts, and orders.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/open-source-workflow-engine/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Workflow Engine Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Open-Source Workflow Engine</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Step orchestration runner with state transitions and failure recovery.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/realtime-chat-app/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Realtime Chat App</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Real-Time Multi-User Chat App</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Live messaging room interface with presence and event stream updates.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/serverless-microservice-aws/" target="_blank" rel="noopener noreferrer" class="project-card">
-              <div class="project-image-box">Serverless Microservice Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Serverless Microservice on AWS</h4>
-                <p class="text-xs text-[#6A7A6E]">Cloud Architecture</p>
-                <p class="text-xs leading-relaxed">Stateless event-driven service design and endpoint routing.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/secure-file-vault-aes256/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">AES-256 File Vault</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Secure File Vault with AES-256</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Encryption and decryption workflow for protecting sensitive payloads.</p>
+                </div>
+              </a>
 
-            <!-- Duplicate set -->
-            <a href="https://fav-emmanuel.github.io/custom-linter-static-analyzer/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Static Analyzer Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Custom Linter &amp; Static Analyzer</h4>
-                <p class="text-xs text-[#6A7A6E]">Python / TypeScript</p>
-                <p class="text-xs leading-relaxed">Rule-driven code inspection checking style, patterns, and diagnostics.</p>
-              </div>
-            </a>
+              <!-- Duplicate set -->
+              <a href="https://fav-emmanuel.github.io/async-high-throughput-scraper/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Async Scraper</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Async High-Throughput Scraper</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Concurrent collection pipeline with rate limiting and retry handling.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/high-frequency-trading-backengine/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Trading Backengine Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">High-Frequency Trading Backengine</h4>
-                <p class="text-xs text-[#6A7A6E]">Systems &amp; Simulation</p>
-                <p class="text-xs leading-relaxed">Event-driven order book and strategy simulation engine.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/etl-data-pipeline-airflow/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Airflow ETL Pipeline</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">ETL Data Pipeline with Airflow</h4>
+                  <p class="text-xs text-[#6C7A70]">Python + Airflow</p>
+                  <p class="text-xs leading-relaxed">Scheduled DAG stages extracting, transforming, and loading datasets.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/local-rag-document-search/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Local RAG Search Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Local RAG Document Search Engine</h4>
-                <p class="text-xs text-[#6A7A6E]">Python + Vector Search</p>
-                <p class="text-xs leading-relaxed">Document retrieval and context-grounded querying over local notes.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/graphql-ecommerce-api/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">GraphQL E-Commerce API</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">GraphQL E-Commerce API Server</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Typed schema queries and mutations for products, carts, and orders.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/open-source-workflow-engine/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Workflow Engine Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Open-Source Workflow Engine</h4>
-                <p class="text-xs text-[#6A7A6E]">TypeScript</p>
-                <p class="text-xs leading-relaxed">Step orchestration runner with state transitions and failure recovery.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/realtime-chat-app/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Realtime Chat App</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Real-Time Multi-User Chat App</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Live messaging room interface with presence and event stream updates.</p>
+                </div>
+              </a>
 
-            <a href="https://fav-emmanuel.github.io/serverless-microservice-aws/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
-              <div class="project-image-box">Serverless Microservice Preview</div>
-              <div class="project-text-box">
-                <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-[#F4F1EA] w-fit">Tier 5</span>
-                <h4 class="font-bold text-base text-[#3A4A3E]">Serverless Microservice on AWS</h4>
-                <p class="text-xs text-[#6A7A6E]">Cloud Architecture</p>
-                <p class="text-xs leading-relaxed">Stateless event-driven service design and endpoint routing.</p>
-              </div>
-            </a>
+              <a href="https://fav-emmanuel.github.io/secure-file-vault-aes256/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">AES-256 File Vault</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 4</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Secure File Vault with AES-256</h4>
+                  <p class="text-xs text-[#6C7A70]">Python</p>
+                  <p class="text-xs leading-relaxed">Encryption and decryption workflow for protecting sensitive payloads.</p>
+                </div>
+              </a>
+            </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- About & Tech Stack -->
-      <section id="about" class="bg-[#F4F1EA] p-6 md:p-8 rounded-2xl border border-[#E3DEC3] shadow-sm space-y-3">
-        <h2 class="text-lg font-bold text-[#3A4A3E]">About Me</h2>
+        <!-- TIER 5 -->
+        <section class="space-y-4">
+          <h3 class="text-xl font-semibold text-[#2C3A30] border-b border-[#E8C5D0] pb-2">Tier 5: Compilers, AI &amp; Distributed Systems</h3>
+          <div class="tier-scroll relative w-full py-2" tabindex="0" aria-label="Tier 5 projects">
+            <div class="animate-marquee flex gap-6">
+              <a href="https://fav-emmanuel.github.io/custom-linter-static-analyzer/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Static Analyzer</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Custom Linter &amp; Static Analyzer</h4>
+                  <p class="text-xs text-[#6C7A70]">Python / TypeScript</p>
+                  <p class="text-xs leading-relaxed">Rule-driven code inspection checking style, patterns, and diagnostics.</p>
+                </div>
+              </a>
+
+              <a href="https://fav-emmanuel.github.io/high-frequency-trading-backengine/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Trading Backengine</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">High-Frequency Trading Backengine</h4>
+                  <p class="text-xs text-[#6C7A70]">Systems &amp; Simulation</p>
+                  <p class="text-xs leading-relaxed">Event-driven order book and strategy simulation engine.</p>
+                </div>
+              </a>
+
+              <a href="https://fav-emmanuel.github.io/local-rag-document-search/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Local RAG Search</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Local RAG Document Search Engine</h4>
+                  <p class="text-xs text-[#6C7A70]">Python + Vector Search</p>
+                  <p class="text-xs leading-relaxed">Document retrieval and context-grounded querying over local notes.</p>
+                </div>
+              </a>
+
+              <a href="https://fav-emmanuel.github.io/open-source-workflow-engine/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Workflow Engine</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Open-Source Workflow Engine</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Step orchestration runner with state transitions and failure recovery.</p>
+                </div>
+              </a>
+
+              <a href="https://fav-emmanuel.github.io/serverless-microservice-aws/" target="_blank" rel="noopener noreferrer" class="project-card">
+                <div class="project-image-box">Serverless Microservice</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Serverless Microservice on AWS</h4>
+                  <p class="text-xs text-[#6C7A70]">Cloud Architecture</p>
+                  <p class="text-xs leading-relaxed">Stateless event-driven service design and endpoint routing.</p>
+                </div>
+              </a>
+
+              <!-- Duplicate set -->
+              <a href="https://fav-emmanuel.github.io/custom-linter-static-analyzer/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Static Analyzer</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Custom Linter &amp; Static Analyzer</h4>
+                  <p class="text-xs text-[#6C7A70]">Python / TypeScript</p>
+                  <p class="text-xs leading-relaxed">Rule-driven code inspection checking style, patterns, and diagnostics.</p>
+                </div>
+              </a>
+
+              <a href="https://fav-emmanuel.github.io/high-frequency-trading-backengine/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Trading Backengine</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">High-Frequency Trading Backengine</h4>
+                  <p class="text-xs text-[#6C7A70]">Systems &amp; Simulation</p>
+                  <p class="text-xs leading-relaxed">Event-driven order book and strategy simulation engine.</p>
+                </div>
+              </a>
+
+              <a href="https://fav-emmanuel.github.io/local-rag-document-search/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Local RAG Search</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Local RAG Document Search Engine</h4>
+                  <p class="text-xs text-[#6C7A70]">Python + Vector Search</p>
+                  <p class="text-xs leading-relaxed">Document retrieval and context-grounded querying over local notes.</p>
+                </div>
+              </a>
+
+              <a href="https://fav-emmanuel.github.io/open-source-workflow-engine/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Workflow Engine</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Open-Source Workflow Engine</h4>
+                  <p class="text-xs text-[#6C7A70]">TypeScript</p>
+                  <p class="text-xs leading-relaxed">Step orchestration runner with state transitions and failure recovery.</p>
+                </div>
+              </a>
+
+              <a href="https://fav-emmanuel.github.io/serverless-microservice-aws/" target="_blank" rel="noopener noreferrer" class="project-card" aria-hidden="true">
+                <div class="project-image-box">Serverless Microservice</div>
+                <div class="project-text-box">
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full w-fit">Tier 5</span>
+                  <h4 class="font-bold text-base text-[#2C3A30]">Serverless Microservice on AWS</h4>
+                  <p class="text-xs text-[#6C7A70]">Cloud Architecture</p>
+                  <p class="text-xs leading-relaxed">Stateless event-driven service design and endpoint routing.</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ABOUT & TECH STACK -->
+      <section id="about" class="bg-white p-6 md:p-8 rounded-2xl border border-[#E8C5D0] shadow-sm space-y-4">
+        <h2 class="text-xl font-bold text-[#2C3A30]">About Me</h2>
         <p class="text-sm leading-relaxed">
-          I'm Favour Emmanuel, a BSc (Hons) Software Engineering student building practical tools, full-stack web apps, and embedded AI systems while working toward software engineering and AI/ML roles.
+          I'm Favour Emmanuel, a Software Engineering undergraduate building practical software tools, web applications, and AI/embedded systems—combining clean architecture with hands-on iteration.
         </p>
-      </section>
-
-      <section id="tech-stack" class="bg-[#F4F1EA] p-6 md:p-8 rounded-2xl border border-[#E3DEC3] shadow-sm space-y-3">
-        <h2 class="text-lg font-bold text-[#3A4A3E]">Tech Stack</h2>
-        <ul class="space-y-2 text-sm">
-          <li class="bg-[#FAF7F0] px-3.5 py-2 rounded-xl border border-[#E3DEC3]">
-            <strong class="text-[#3A4A3E]">Languages:</strong> Python, TypeScript, HTML/CSS, SQL, C++, Dart
-          </li>
-          <li class="bg-[#FAF7F0] px-3.5 py-2 rounded-xl border border-[#E3DEC3]">
-            <strong class="text-[#3A4A3E]">Frameworks &amp; Data:</strong> React, Next.js, FastAPI, PostgreSQL (pgvector), Tailwind CSS
-          </li>
-          <li class="bg-[#FAF7F0] px-3.5 py-2 rounded-xl border border-[#E3DEC3]">
-            <strong class="text-[#3A4A3E]">Tools &amp; Hardware:</strong> Git/GitHub, PlatformIO, ESP32-S3, VS Code
-          </li>
-        </ul>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs pt-1">
+          <div class="bg-[#FBF1F4] px-4 py-3 rounded-xl border border-[#E8C5D0]">
+            <strong class="text-[#2C3A30]">Languages:</strong> Python, TypeScript, HTML/CSS, SQL, C++, Dart
+          </div>
+          <div class="bg-[#EEF3EC] px-4 py-3 rounded-xl border border-[#CCD8C6]">
+            <strong class="text-[#2C3A30]">Stack &amp; Data:</strong> React, Next.js, FastAPI, PostgreSQL (pgvector), Tailwind CSS
+          </div>
+          <div class="bg-[#FBF1F4] px-4 py-3 rounded-xl border border-[#E8C5D0]">
+            <strong class="text-[#2C3A30]">Tools &amp; Hardware:</strong> Git/GitHub, PlatformIO, ESP32-S3, VS Code
+          </div>
+        </div>
       </section>
     </main>
   </div>

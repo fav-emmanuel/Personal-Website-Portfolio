@@ -1,0 +1,83 @@
+:root {
+  --bg-lily: #FCFBF9;
+  --surface-blush: #FBF1F4;
+  --surface-sage: #EEF3EC;
+  --card-white: #FFFFFF;
+  --border-pink: #E8C5D0;
+  --border-sage: #CCD8C6;
+  --border-hover: #D99EB2;
+  --ink-forest: #2C3A30;
+  --ink-sage: #4A5D4E;
+  --ink-muted: #6C7A70;
+  --rose-pill-bg: #F6DCE4;
+  --rose-pill-border: #DFB0BF;
+  --rose-pill-ink: #7A3E50;
+  --sage-pill-bg: #E2ECE0;
+  --sage-pill-border: #B7CBB3;
+  --sage-pill-ink: #384C3C;
+}
+
+body.sandbox-page {
+  font-family: 'Comfortaa', cursive, sans-serif !important;
+  background-color: var(--bg-lily) !important;
+  background-image:
+    radial-gradient(circle at 10% 10%, rgba(246, 220, 228, 0.5), transparent 36%),
+    radial-gradient(circle at 90% 88%, rgba(226, 236, 224, 0.5), transparent 40%),
+    radial-gradient(#E8C5D0 0.7px, transparent 0.7px) !important;
+  background-size: 100% 100%, 100% 100%, 24px 24px !important;
+  color: var(--ink-sage) !important;
+  line-height: 1.65;
+}
+
+body.sandbox-page h1,
+body.sandbox-page h2,
+body.sandbox-page h3 {
+  color: var(--ink-forest) !important;
+  letter-spacing: -0.01em;
+}
+
+body.sandbox-page section {
+  background-color: var(--card-white) !important;
+  border: 1px solid var(--border-pink) !important;
+  border-radius: 1.25rem !important;
+  box-shadow: 0 8px 20px -10px rgba(122, 62, 80, 0.09) !important;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+body.sandbox-page section:hover {
+  border-color: var(--border-hover) !important;
+  box-shadow: 0 14px 28px -10px rgba(122, 62, 80, 0.14) !important;
+}
+
+body.sandbox-page > div > div:first-child span:first-child {
+  background-color: var(--rose-pill-bg) !important;
+  border-color: var(--rose-pill-border) !important;
+  color: var(--rose-pill-ink) !important;
+}
+
+body.sandbox-page input:not([type="checkbox"]),
+body.sandbox-page select,
+body.sandbox-page textarea {
+  background-color: var(--bg-lily) !important;
+  border: 1px solid var(--border-pink) !important;
+  color: var(--ink-forest) !important;
+  border-radius: 0.85rem !important;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+body.sandbox-page input:not([type="checkbox"]):focus,
+body.sandbox-page select:focus,
+body.sandbox-page textarea:focus {
+  outline: none !important;
+  border-color: var(--ink-sage) !important;
+  box-shadow: 0 0 0 3px rgba(217, 158, 178, 0.28) !important;
+}
+
+body.sandbox-page button {
+  border-radius: 0.85rem !important;
+  transition: transform 0.15s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+body.sandbox-page button:active {
+  transform: scale(0.97);
+}

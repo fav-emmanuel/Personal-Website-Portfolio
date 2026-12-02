@@ -678,66 +678,47 @@
     </main>
   </div>
 
-    <script>
+   <script>
     document.querySelectorAll('.tier-scroll').forEach((container) => {
       const track = container.querySelector('.animate-marquee');
-      let rafId = null;
-      let velocity = 0;
-      let isActive = false;
+      let resumeTimer = null;
 
       function getHalfWidth() {
         return track ? track.scrollWidth / 2 : container.scrollWidth / 2;
       }
 
-      function normalizeScroll() {
+      function wrapEndless() {
         const halfWidth = getHalfWidth();
         if (halfWidth <= 0) return;
-        if (container.scrollLeft >= halfWidth) {
+
+        while (container.scrollLeft >= halfWidth) {
           container.scrollLeft -= halfWidth;
-        } else if (container.scrollLeft < 0) {
+        }
+        while (container.scrollLeft < 0) {
           container.scrollLeft += halfWidth;
         }
       }
 
-      function step() {
-        if (!isActive) {
-          rafId = null;
-          return;
-        }
-
-        if (Math.abs(velocity) > 0.15) {
-          container.scrollLeft += velocity;
-          normalizeScroll();
-          velocity *= 0.92;
-        }
-
-        rafId = requestAnimationFrame(step);
-      }
-
-      function startLoop() {
-        isActive = true;
+      function pauseRevolving() {
         if (track) {
           track.style.animationPlayState = 'paused';
         }
-        if (!rafId) {
-          rafId = requestAnimationFrame(step);
-        }
+        clearTimeout(resumeTimer);
       }
 
-      function stopLoop() {
-        isActive = false;
-        velocity = 0;
-        if (rafId) {
-          cancelAnimationFrame(rafId);
-          rafId = null;
-        }
-        if (track) {
-          track.style.animationPlayState = '';
-        }
+      function scheduleResume() {
+        clearTimeout(resumeTimer);
+        resumeTimer = setTimeout(() => {
+          if (!container.matches(':hover') && !container.matches(':focus-within')) {
+            if (track) {
+              track.style.animationPlayState = '';
+            }
+          }
+        }, 450);
       }
 
-      container.addEventListener('mouseenter', startLoop);
-      container.addEventListener('focusin', startLoop);
+      container.addEventListener('mouseenter', pauseRevolving);
+      container.addEventListener('focusin', pauseRevolving);
 
       container.addEventListener(
         'wheel',
@@ -746,24 +727,38 @@
             const delta = Math.abs(e.deltaY) > Math.abs(e.deltaX) ? e.deltaY : e.deltaX;
             if (delta !== 0) {
               e.preventDefault();
-              startLoop();
-              velocity += delta * 0.35;
+              pauseRevolving();
+              container.scrollLeft += delta;
+              wrapEndless();
+              scheduleResume();
             }
           }
         },
         { passive: false }
       );
 
+      container.addEventListener('scroll', () => {
+        pauseRevolving();
+        wrapEndless();
+        scheduleResume();
+      });
+
       container.addEventListener('mouseleave', () => {
         if (!container.matches(':focus-within')) {
-          stopLoop();
+          clearTimeout(resumeTimer);
+          if (track) {
+            track.style.animationPlayState = '';
+          }
         }
       });
 
       container.addEventListener('focusout', () => {
         setTimeout(() => {
           if (!container.matches(':focus-within') && !container.matches(':hover')) {
-            stopLoop();
+            clearTimeout(resumeTimer);
+            if (track) {
+              track.style.animationPlayState = '';
+            }
           }
         }, 0);
       });

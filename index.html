@@ -680,6 +680,32 @@
 
   <script>
     document.querySelectorAll('.tier-scroll').forEach((container) => {
+      const track = container.querySelector('.animate-marquee');
+      let scrollResumeTimer = null;
+
+      function pauseMarqueeTemporarily() {
+        if (!track) return;
+        track.style.animationPlayState = 'paused';
+        clearTimeout(scrollResumeTimer);
+        scrollResumeTimer = setTimeout(() => {
+          const isHovered = container.matches(':hover') || container.matches(':focus-within');
+          if (!isHovered) {
+            track.style.animationPlayState = '';
+          }
+        }, 900);
+      }
+
+      function wrapScrollInfinite() {
+        const halfWidth = container.scrollWidth / 2;
+        if (halfWidth <= 0) return;
+
+        if (container.scrollLeft >= halfWidth) {
+          container.scrollLeft -= halfWidth;
+        } else if (container.scrollLeft <= 0) {
+          container.scrollLeft += halfWidth;
+        }
+      }
+
       container.addEventListener(
         'wheel',
         (e) => {
@@ -687,13 +713,28 @@
             container.scrollWidth > container.clientWidth &&
             Math.abs(e.deltaY) > Math.abs(e.deltaX)
           ) {
-            container.scrollLeft += e.deltaY;
             e.preventDefault();
+            pauseMarqueeTemporarily();
+            container.scrollLeft += e.deltaY;
+            wrapScrollInfinite();
           }
         },
         { passive: false }
       );
+
+      container.addEventListener('scroll', () => {
+        pauseMarqueeTemporarily();
+        wrapScrollInfinite();
+      });
+
+      container.addEventListener('mouseleave', () => {
+        if (!container.matches(':focus-within')) {
+          clearTimeout(scrollResumeTimer);
+          if (track) track.style.animationPlayState = '';
+        }
+      });
     });
   </script>
+
 </body>
 </html>

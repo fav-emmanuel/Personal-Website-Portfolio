@@ -134,3 +134,34 @@ body {
     -webkit-mask-image: none;
   }
 }
+
+/* Incomplete Tier Cards (no 404 links) */
+.project-card--incomplete {
+  cursor: default;
+  opacity: 0.88;
+}
+
+.project-card--incomplete:hover {
+  transform: none;
+  border-color: var(--border-pink);
+  box-shadow: none;
+}
+
+.project-card--incomplete .project-image-box {
+  background: linear-gradient(135deg, #F5F2EE 0%, #FFFFFF 55%, #EEF3EC 100%);
+}
+
+.project-card--incomplete .project-image-box::after {
+  content: "Incomplete — In Progress";
+  background-color: #EEF3EC;
+  border: 1px solid var(--sage-pill-border);
+  color: var(--sage-pill-ink);
+  box-shadow: none;
+  transform: none;
+}
+
+.project-card--incomplete:hover .project-image-box::after {
+  background-color: #EEF3EC;
+  transform: none;
+}
+
